@@ -28,6 +28,15 @@ subprojects {
 subprojects {
     project.evaluationDependsOn(":app")
 }
+// AGP 9 + android.builtInKotlin=false. facebook_app_events는 AGP 9이면
+// Kotlin 플러그인을 넣지 않는다. 그래서 여기서만 먼저 넣는다.
+subprojects {
+    project.beforeEvaluate {
+        if (project.name == "facebook_app_events") {
+            project.pluginManager.apply("org.jetbrains.kotlin.android")
+        }
+    }
+}
 
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)

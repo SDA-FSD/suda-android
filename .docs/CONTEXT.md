@@ -48,7 +48,7 @@ flutter run --flavor dev -t lib/main.dart --dart-define=ENV=dev -d R59M801MDFM
 - `adb` 미인식: `export PATH=$PATH:~/Library/Android/sdk/platform-tools`
 - 패키지: `kr.sudatalk.app` + `.local`/`.dev`/`.stg` (prd는 suffix 없음)
 - local HTTP: `android/app/src/local` cleartext
-- release: R8 ON. AGP 9 호환 `android.builtInKotlin=false`·`android.newDsl=false` 유지
+- release: R8 ON. AGP 9 호환 `android.builtInKotlin=false`·`android.newDsl=false` 유지. `facebook_app_events`만 `android/build.gradle.kts`에서 Kotlin 플러그인을 먼저 넣는다(AGP 9이면 SDK가 Kotlin을 생략함).
 
 ### iOS
 ```bash
@@ -189,7 +189,7 @@ xcrun altool --upload-app --type ios -f build/ios/ipa/suda.ipa --apiKey "$(cat ~
 - 응답 `{ successYn, pendingYn, finishYn }`. AOS는 `finishYn` 무시(consume/ack 서버). **iOS는 `finishYn=Y`만** `completePurchase`. Play `PurchaseStatus.pending` 또는 verify `pendingYn=Y`는 **실패가 아님**: overlay 종료 + `energyPurchasePendingApproval` 토스트 + **현재 화면 유지**. unfinished/pending인 **같은 productId**만 재구매 disable(전면 UI·다른 상품은 열림). 이후 purchased는 orphan verify. 지급은 웹훅+다음 energy refresh.
 - Restore/Change Plan verify: `offerSessionId`/`paywallSessionId` 없음. Restore는 트랜잭션당 1회, **소모품 호출 금지**. 미finish 재시도: iOS는 다음 `purchaseStream`(StoreKit 재전달) + 같은 verify. **AOS는 `purchaseStream` + `queryPastPurchases`**. **앱 기동 즉시** `ensureListening`(Home 대기 없음). 토큰 없으면 unfinished queue, overlay 없음. JWT 세션 복원은 queue를 verify. **신규 로그인**의 pre-login unfinished는 iOS `appAccountToken` 미전송이라 현재 계정에 붙이지 않음(finish 안 함). AOS는 `obfuscatedAccountId`가 현재 userId 해시와 같을 때만 verify. 서버 idempotency는 **transactionId 단위**(originalTransactionId는 구독 chain 식별, renewal 중복 처리 금지). Home `ensureListening`은 idempotent. `purchaseToken`당 verify 1회.
 - GA4(prd만): verify HTTP가 성공하고 `pendingYn`이 아닐 때만. 단건 `purchase`, 구독 `subscribe`(`value`=구매 시작 시 스토어 `rawPrice`, 이탈 후 완료는 `IapPriceCache` meta, 가격 없으면 미전송, `currency`, `transaction_id`=`purchaseID`, 구독은 `base_plan_id`). Restore·Change Plan·이미 verify한 토큰·승인 대기는 미전송. `purchaseID`는 기기 저장(최근 200). iOS 구독 갱신은 다음 실행의 unfinished verify에 포함. AOS 갱신은 서버 ack 후면 미포함. AOS 구독은 base plan을 메모리에서 못 찾으면 월/연 가격을 추측하지 않고 미전송. 환불·과거 결제 소급 없음.
-- Meta(prd만, App ID `1264040849127418`): SDK 자동 시작·자동 결제 수집은 끔. prd에서만 초기화하고 활성화 이벤트로 설치를 보냄. 가입은 약관 동의 성공 직후 Completed Registration. 구매는 GA4와 같은 조건. 단건 Purchase, 구독 Subscribe(`purchaseID` 별도 저장, 최근 200). iOS 추적 허용 창은 띄우지 않음. AOS 갱신은 앱이 보지 않음.
+- Meta(prd만, App ID `1264040849127418`): SDK 자동 시작·자동 결제 수집은 끔. prd에서만 초기화하고, 이미 떠 있는 실행도 `fb_mobile_activate_app`을 바로 flush한다. 가입은 약관 동의 성공 직후 Completed Registration. 구매는 GA4와 같은 조건. 단건 Purchase, 구독 Subscribe(`purchaseID` 별도 저장, 최근 200). iOS 추적 허용 창은 띄우지 않음. AOS 갱신은 앱이 보지 않음.
 - Paywall impression: mount `POST /v1/impressions/subscriptions` `{screen}` → sessionId. CTA `PUT` `{paywallSessionId, basePlanId}`. Lab skip. Restore/Change Plan은 `store_purchase_completed` 집계 안 함. Speech Feedback 잠금 Paywall screen: `speech_feedback_rp_result`(RP Result)·`speech_feedback_history`(Profile History)·`speech_feedback_view_chat`(View Chat). Result 마지막 에피소드·시스템 뒤로가기·X(`feedbackLockedYn=='Y'`)는 Result 위 `rp_result_got_it` 후 Overview. 다음 에피소드 버튼의 잠금도 Result 위 같은 screen이고, 화면을 덮으면 그 아래에서 다음 에피소드로 교체(닫기·구독 모두). Overview는 이 페이월을 띄우지 않는다. 과거 `speech_feedback`는 레거시 집계만.
 - Change Plan: 월간 구독자만 (`subscriptionBasePlanId==bp-premium-monthly`) → 연간. AOS `ReplacementMode.withoutProration`. iOS 같은 그룹 `premium_yearly` 구매(다음 renewal crossgrade). verify 직후 simple은 계속 monthly
 - Restore UI: **Paywall 하단 링크 + Setting Account 다음 행, iOS만**. 에너지 팝업에는 없음

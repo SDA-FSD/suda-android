@@ -33,7 +33,10 @@ class MetaAppEventsService {
       await _events.setAutoLogAppEventsEnabled(false);
       await _events.setAutoLogMetaDataEnabled(false);
       await _events.setAdvertiserIdCollectionEnabled(Platform.isAndroid);
+      // activateApp은 이후 onResume만 기록한다. 이미 떠 있는 실행은 직접 보낸다.
       await _events.activateApp();
+      await _events.logEvent(name: 'fb_mobile_activate_app');
+      await _events.flush();
       debugPrint('[DEBUG] Meta activateApp sent');
     } catch (e, st) {
       _ready = null;
@@ -49,6 +52,7 @@ class MetaAppEventsService {
     try {
       await initialize();
       await _events.logCompletedRegistration(registrationMethod: 'agreement');
+      await _events.flush();
       debugPrint('[DEBUG] Meta CompletedRegistration sent');
     } catch (e, st) {
       debugPrint('[DEBUG] Meta CompletedRegistration failed: $e\n$st');
@@ -112,6 +116,7 @@ class MetaAppEventsService {
           parameters: parameters,
         );
       }
+      await _events.flush();
       debugPrint('[DEBUG] Meta $name sent orderId=$order');
       if (order.isNotEmpty) await _rememberReported(order);
     } catch (e, st) {
