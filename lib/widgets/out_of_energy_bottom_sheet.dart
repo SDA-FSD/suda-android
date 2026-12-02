@@ -599,7 +599,6 @@ class _OutOfEnergyBottomSheetState extends State<OutOfEnergyBottomSheet> {
                           badgeColor: const Color(0xFF9A6BFF),
                           expandedChild: _PremiumExpanded(
                             l10n: l10n,
-                            trialEligible: !_energy.hasSubscriptionEver,
                             onCta: () => unawaited(_onPremium()),
                           ),
                         ),
@@ -998,12 +997,10 @@ class _InnerGlow extends StatelessWidget {
 
 class _PremiumExpanded extends StatelessWidget {
   final AppLocalizations l10n;
-  final bool trialEligible;
   final VoidCallback onCta;
 
   const _PremiumExpanded({
     required this.l10n,
-    required this.trialEligible,
     required this.onCta,
   });
 
@@ -1029,9 +1026,7 @@ class _PremiumExpanded extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             _SheetCtaButton(
-              label: trialEligible
-                  ? l10n.outOfEnergyTry7DaysFree
-                  : l10n.outOfEnergyExplorePremium,
+              label: l10n.outOfEnergyExplorePremium,
               color: const Color(0xFF8A38F5),
               onPressed: onCta,
             ),
