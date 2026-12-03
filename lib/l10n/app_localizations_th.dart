@@ -1050,9 +1050,6 @@ class AppLocalizationsTh extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'ฟีดแบ็กประโยคจาก AI';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'ทดลองใช้ฟรี 7 วัน';
-
-  @override
   String get outOfEnergyExplorePremium => 'ดูพรีเมียม';
 
   @override
@@ -1232,12 +1229,6 @@ class AppLocalizationsTh extends AppLocalizations {
 
   @override
   String get paywallCta => 'สมัครเลย';
-
-  @override
-  String get paywallTrialCaptionAnnual => 'ชำระรายปีหลังทดลองใช้ฟรี 7 วัน';
-
-  @override
-  String get paywallTrialCaptionMonthly => 'ชำระรายเดือนหลังทดลองใช้ฟรี 7 วัน';
 
   @override
   String get paywallAutoRenewNotice =>

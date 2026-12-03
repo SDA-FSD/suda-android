@@ -1078,9 +1078,6 @@ class AppLocalizationsFil extends AppLocalizations {
       'AI feedback sa mga pangungusap';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Subukan nang libre nang 7 araw';
-
-  @override
   String get outOfEnergyExplorePremium => 'Tuklasin ang Premium';
 
   @override
@@ -1263,14 +1260,6 @@ class AppLocalizationsFil extends AppLocalizations {
 
   @override
   String get paywallCta => 'Mag-subscribe Ngayon';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Sisingilin taun-taon pagkatapos ng 7 araw na libre';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Sisingilin buwan-buwan pagkatapos ng 7 araw na libre';
 
   @override
   String get paywallAutoRenewNotice =>

@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "推荐",
   "outOfEnergyPremiumBenefitEnergy": "能量上限升级至30",
   "outOfEnergyPremiumBenefitFeedback": "提供AI句子反馈",
-  "outOfEnergyTry7DaysFree": "免费试用7天",
   "outOfEnergyExplorePremium": "了解高级会员",
   "outOfEnergyChatPassTitle": "10分钟畅聊通行证",
   "outOfEnergyPayOnce": "单次购买",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "按月订阅，灵活使用。",
   "paywallBestBadge": "最划算",
   "paywallCta": "立即订阅",
-  "paywallTrialCaptionAnnual": "7天免费试用后按年计费",
-  "paywallTrialCaptionMonthly": "7天免费试用后按月计费",
   "paywallAutoRenewNotice": "除非在当前计费周期结束前至少24小时取消订阅，否则订阅将自动续订。",
   "paywallPricePerMonth": "{price}/月",
   "@paywallPricePerMonth": {

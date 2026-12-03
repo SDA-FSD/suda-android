@@ -1064,9 +1064,6 @@ class AppLocalizationsId extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'Masukan kalimat dari AI';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Coba gratis 7 hari';
-
-  @override
   String get outOfEnergyExplorePremium => 'Jelajahi Premium';
 
   @override
@@ -1248,14 +1245,6 @@ class AppLocalizationsId extends AppLocalizations {
 
   @override
   String get paywallCta => 'Berlangganan sekarang';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Ditagih tahunan setelah 7 hari gratis';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Ditagih bulanan setelah 7 hari gratis';
 
   @override
   String get paywallAutoRenewNotice =>

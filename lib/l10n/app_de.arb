@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "Empfohlen",
   "outOfEnergyPremiumBenefitEnergy": "Upgrade auf max. 30 Energie",
   "outOfEnergyPremiumBenefitFeedback": "KI-Satzfeedback",
-  "outOfEnergyTry7DaysFree": "7 Tage gratis testen",
   "outOfEnergyExplorePremium": "Premium entdecken",
   "outOfEnergyChatPassTitle": "10-Min-Chat-Pass",
   "outOfEnergyPayOnce": "Einmalkauf",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "Flexibel Monat für Monat.",
   "paywallBestBadge": "TOP",
   "paywallCta": "Jetzt abonnieren",
-  "paywallTrialCaptionAnnual": "Jährliche Abrechnung nach 7 Tagen gratis",
-  "paywallTrialCaptionMonthly": "Monatliche Abrechnung nach 7 Tagen gratis",
   "paywallAutoRenewNotice": "Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Abrechnungszeitraums gekündigt werden.",
   "paywallPricePerMonth": "{price}/Monat",
   "@paywallPricePerMonth": {

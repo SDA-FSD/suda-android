@@ -1022,9 +1022,6 @@ class AppLocalizationsKo extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'AI 문장 피드백 제공';
 
   @override
-  String get outOfEnergyTry7DaysFree => '7일 무료 체험하기';
-
-  @override
   String get outOfEnergyExplorePremium => '프리미엄 알아보기';
 
   @override
@@ -1197,12 +1194,6 @@ class AppLocalizationsKo extends AppLocalizations {
 
   @override
   String get paywallCta => '구독하기';
-
-  @override
-  String get paywallTrialCaptionAnnual => '7일 무료 체험 후 연간 결제';
-
-  @override
-  String get paywallTrialCaptionMonthly => '7일 무료 체험 후 월간 결제';
 
   @override
   String get paywallAutoRenewNotice =>

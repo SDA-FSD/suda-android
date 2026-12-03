@@ -1062,9 +1062,6 @@ class AppLocalizationsVi extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'Phản hồi câu từ AI';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Dùng thử miễn phí 7 ngày';
-
-  @override
   String get outOfEnergyExplorePremium => 'Khám phá Premium';
 
   @override
@@ -1243,14 +1240,6 @@ class AppLocalizationsVi extends AppLocalizations {
 
   @override
   String get paywallCta => 'Đăng ký ngay';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Thanh toán theo năm sau 7 ngày dùng thử miễn phí';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Thanh toán theo tháng sau 7 ngày dùng thử miễn phí';
 
   @override
   String get paywallAutoRenewNotice =>

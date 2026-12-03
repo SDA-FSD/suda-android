@@ -449,7 +449,6 @@
   "outOfEnergyRecommended": "Recommended",
   "outOfEnergyPremiumBenefitEnergy": "Upgrade to 30 energy",
   "outOfEnergyPremiumBenefitFeedback": "AI Sentence feedback",
-  "outOfEnergyTry7DaysFree": "Try 7 days free",
   "outOfEnergyExplorePremium": "Explore Premium",
   "outOfEnergyChatPassTitle": "10-min Chat Pass",
   "outOfEnergyPayOnce": "Pay once",
@@ -514,8 +513,6 @@
   "paywallMonthlyPlanSubtitle": "Flexible monthly access.",
   "paywallBestBadge": "BEST",
   "paywallCta": "Start Now",
-  "paywallTrialCaptionAnnual": "Billed annually after 7 days free",
-  "paywallTrialCaptionMonthly": "Billed monthly after 7 days free",
   "paywallAutoRenewNotice": "Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period.",
   "paywallPricePerMonth": "{price}/month",
   "@paywallPricePerMonth": {

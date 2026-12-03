@@ -1068,9 +1068,6 @@ class AppLocalizationsMs extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'Maklum balas ayat AI';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Cuba percuma 7 hari';
-
-  @override
   String get outOfEnergyExplorePremium => 'Terokai Premium';
 
   @override
@@ -1253,14 +1250,6 @@ class AppLocalizationsMs extends AppLocalizations {
 
   @override
   String get paywallCta => 'Langgan Sekarang';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Dibil secara tahunan selepas 7 hari percuma';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Dibil secara bulanan selepas 7 hari percuma';
 
   @override
   String get paywallAutoRenewNotice =>

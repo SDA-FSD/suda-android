@@ -1079,9 +1079,6 @@ class AppLocalizationsPt extends AppLocalizations {
       'Feedback da IA sobre suas frases';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Teste 7 dias grátis';
-
-  @override
   String get outOfEnergyExplorePremium => 'Conheça o Premium';
 
   @override
@@ -1263,12 +1260,6 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get paywallCta => 'Assinar agora';
-
-  @override
-  String get paywallTrialCaptionAnnual => 'Cobrança anual após 7 dias grátis';
-
-  @override
-  String get paywallTrialCaptionMonthly => 'Cobrança mensal após 7 dias grátis';
 
   @override
   String get paywallAutoRenewNotice =>

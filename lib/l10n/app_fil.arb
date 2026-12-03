@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "Inirerekomenda",
   "outOfEnergyPremiumBenefitEnergy": "I-upgrade sa max na 30 energy",
   "outOfEnergyPremiumBenefitFeedback": "AI feedback sa mga pangungusap",
-  "outOfEnergyTry7DaysFree": "Subukan nang libre nang 7 araw",
   "outOfEnergyExplorePremium": "Tuklasin ang Premium",
   "outOfEnergyChatPassTitle": "10-min na Chat Pass",
   "outOfEnergyPayOnce": "Isang beses na bili",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "Flexible na access buwan-buwan.",
   "paywallBestBadge": "PINAKASULIT",
   "paywallCta": "Mag-subscribe Ngayon",
-  "paywallTrialCaptionAnnual": "Sisingilin taun-taon pagkatapos ng 7 araw na libre",
-  "paywallTrialCaptionMonthly": "Sisingilin buwan-buwan pagkatapos ng 7 araw na libre",
   "paywallAutoRenewNotice": "Awtomatikong mare-renew ang subscription maliban kung kanselahin ito nang hindi bababa sa 24 na oras bago matapos ang kasalukuyang billing period.",
   "paywallPricePerMonth": "{price}/buwan",
   "@paywallPricePerMonth": {

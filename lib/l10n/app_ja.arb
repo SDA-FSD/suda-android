@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "おすすめ",
   "outOfEnergyPremiumBenefitEnergy": "最大エネルギー30にアップグレード",
   "outOfEnergyPremiumBenefitFeedback": "AI文章フィードバック",
-  "outOfEnergyTry7DaysFree": "7日間無料で試す",
   "outOfEnergyExplorePremium": "プレミアムを見る",
   "outOfEnergyChatPassTitle": "10分チャットパス",
   "outOfEnergyPayOnce": "1回購入",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "月ごとに気軽に利用できます。",
   "paywallBestBadge": "おすすめ",
   "paywallCta": "今すぐ始める",
-  "paywallTrialCaptionAnnual": "7日間無料体験後に年額請求",
-  "paywallTrialCaptionMonthly": "7日間無料体験後に月額請求",
   "paywallAutoRenewNotice": "定期購入は、現在の請求期間が終了する24時間以上前までに解約しない限り、自動的に更新されます。",
   "paywallPricePerMonth": "{price}/月",
   "@paywallPricePerMonth": {

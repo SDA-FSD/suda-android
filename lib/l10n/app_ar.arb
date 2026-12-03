@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "موصى به",
   "outOfEnergyPremiumBenefitEnergy": "الترقية إلى 30 طاقة كحد أقصى",
   "outOfEnergyPremiumBenefitFeedback": "ملاحظات الذكاء الاصطناعي على الجمل",
-  "outOfEnergyTry7DaysFree": "جرّب 7 أيام مجانًا",
   "outOfEnergyExplorePremium": "اكتشف بريميوم",
   "outOfEnergyChatPassTitle": "تمريرة دردشة 10 دقائق",
   "outOfEnergyPayOnce": "شراء لمرة واحدة",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "اشتراك شهري مرن.",
   "paywallBestBadge": "الأفضل",
   "paywallCta": "ابدأ الآن",
-  "paywallTrialCaptionAnnual": "يتم الفوترة سنويًا بعد 7 أيام مجانًا",
-  "paywallTrialCaptionMonthly": "يتم الفوترة شهريًا بعد 7 أيام مجانًا",
   "paywallAutoRenewNotice": "تتجدد الاشتراكات تلقائيًا ما لم تُلغَ قبل 24 ساعة على الأقل من نهاية فترة الفوترة الحالية.",
   "paywallPricePerMonth": "{price}/شهر",
   "@paywallPricePerMonth": {

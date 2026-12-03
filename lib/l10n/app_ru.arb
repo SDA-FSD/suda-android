@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "Рекомендуем",
   "outOfEnergyPremiumBenefitEnergy": "До 30 энергии максимум",
   "outOfEnergyPremiumBenefitFeedback": "ИИ-обратная связь по фразам",
-  "outOfEnergyTry7DaysFree": "Попробовать 7 дней бесплатно",
   "outOfEnergyExplorePremium": "Узнать о Premium",
   "outOfEnergyChatPassTitle": "Чат-пасс на 10 мин",
   "outOfEnergyPayOnce": "Разовая покупка",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "Гибкая помесячная подписка.",
   "paywallBestBadge": "ВЫГОДНО",
   "paywallCta": "Оформить подписку",
-  "paywallTrialCaptionAnnual": "Годовая оплата после 7 дней бесплатно",
-  "paywallTrialCaptionMonthly": "Ежемесячная оплата после 7 дней бесплатно",
   "paywallAutoRenewNotice": "Подписка продлевается автоматически, если её не отменить минимум за 24 часа до окончания текущего расчётного периода.",
   "paywallPricePerMonth": "{price}/мес.",
   "@paywallPricePerMonth": {

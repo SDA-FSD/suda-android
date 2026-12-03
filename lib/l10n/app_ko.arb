@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "추천",
   "outOfEnergyPremiumBenefitEnergy": "최대 에너지 30개로 업그레이드",
   "outOfEnergyPremiumBenefitFeedback": "AI 문장 피드백 제공",
-  "outOfEnergyTry7DaysFree": "7일 무료 체험하기",
   "outOfEnergyExplorePremium": "프리미엄 알아보기",
   "outOfEnergyChatPassTitle": "10분 대화 패스",
   "outOfEnergyPayOnce": "1회 구매",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "월 단위로 부담없이 이용",
   "paywallBestBadge": "BEST",
   "paywallCta": "구독하기",
-  "paywallTrialCaptionAnnual": "7일 무료 체험 후 연간 결제",
-  "paywallTrialCaptionMonthly": "7일 무료 체험 후 월간 결제",
   "paywallAutoRenewNotice": "구독은 현재 결제 기간이 종료되기 최소 24시간 전에 취소하지 않으면\n자동으로 갱신됩니다.",
   "paywallPricePerMonth": "{price}/월",
   "@paywallPricePerMonth": {

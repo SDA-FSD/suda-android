@@ -1074,9 +1074,6 @@ class AppLocalizationsRu extends AppLocalizations {
   String get outOfEnergyPremiumBenefitFeedback => 'ИИ-обратная связь по фразам';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Попробовать 7 дней бесплатно';
-
-  @override
   String get outOfEnergyExplorePremium => 'Узнать о Premium';
 
   @override
@@ -1256,14 +1253,6 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get paywallCta => 'Оформить подписку';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Годовая оплата после 7 дней бесплатно';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Ежемесячная оплата после 7 дней бесплатно';
 
   @override
   String get paywallAutoRenewNotice =>

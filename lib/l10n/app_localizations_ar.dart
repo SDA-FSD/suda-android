@@ -1061,9 +1061,6 @@ class AppLocalizationsAr extends AppLocalizations {
       'ملاحظات الذكاء الاصطناعي على الجمل';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'جرّب 7 أيام مجانًا';
-
-  @override
   String get outOfEnergyExplorePremium => 'اكتشف بريميوم';
 
   @override
@@ -1242,14 +1239,6 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get paywallCta => 'ابدأ الآن';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'يتم الفوترة سنويًا بعد 7 أيام مجانًا';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'يتم الفوترة شهريًا بعد 7 أيام مجانًا';
 
   @override
   String get paywallAutoRenewNotice =>

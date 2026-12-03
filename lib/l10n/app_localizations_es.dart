@@ -1074,9 +1074,6 @@ class AppLocalizationsEs extends AppLocalizations {
       'Feedback de IA sobre tus frases';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Prueba 7 días gratis';
-
-  @override
   String get outOfEnergyExplorePremium => 'Explorar Premium';
 
   @override
@@ -1258,14 +1255,6 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get paywallCta => 'Empezar ahora';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Cobro anual después de 7 días gratis';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Cobro mensual después de 7 días gratis';
 
   @override
   String get paywallAutoRenewNotice =>
@@ -2601,9 +2590,6 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
       'Feedback de IA sobre tus frases';
 
   @override
-  String get outOfEnergyTry7DaysFree => 'Prueba 7 días gratis';
-
-  @override
   String get outOfEnergyExplorePremium => 'Explorar Premium';
 
   @override
@@ -2785,14 +2771,6 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get paywallCta => 'Empezar ahora';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      'Cobro anual después de 7 días gratis';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      'Cobro mensual después de 7 días gratis';
 
   @override
   String get paywallAutoRenewNotice =>

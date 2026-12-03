@@ -370,7 +370,6 @@
   "outOfEnergyRecommended": "Recommandé",
   "outOfEnergyPremiumBenefitEnergy": "Passez à 30 d'énergie max",
   "outOfEnergyPremiumBenefitFeedback": "Feedback IA sur vos phrases",
-  "outOfEnergyTry7DaysFree": "Essayer 7 jours gratuits",
   "outOfEnergyExplorePremium": "Découvrir Premium",
   "outOfEnergyChatPassTitle": "Pass chat 10 min",
   "outOfEnergyPayOnce": "Achat unique",
@@ -435,8 +434,6 @@
   "paywallMonthlyPlanSubtitle": "Un accès mensuel flexible.",
   "paywallBestBadge": "MEILLEURE OFFRE",
   "paywallCta": "Commencer",
-  "paywallTrialCaptionAnnual": "Facturation annuelle après 7 jours gratuits",
-  "paywallTrialCaptionMonthly": "Facturation mensuelle après 7 jours gratuits",
   "paywallAutoRenewNotice": "Les abonnements sont renouvelés automatiquement, sauf s’ils sont résiliés au moins 24 heures avant la fin de la période de facturation en cours.",
   "paywallPricePerMonth": "{price}/mois",
   "@paywallPricePerMonth": {

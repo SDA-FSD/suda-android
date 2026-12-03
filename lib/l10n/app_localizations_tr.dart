@@ -1061,9 +1061,6 @@ class AppLocalizationsTr extends AppLocalizations {
       'Yapay zekâ cümle geri bildirimi';
 
   @override
-  String get outOfEnergyTry7DaysFree => '7 gün ücretsiz dene';
-
-  @override
   String get outOfEnergyExplorePremium => 'Premium\'u keşfet';
 
   @override
@@ -1244,14 +1241,6 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get paywallCta => 'Şimdi Abone Ol';
-
-  @override
-  String get paywallTrialCaptionAnnual =>
-      '7 gün ücretsizden sonra yıllık ücretlendirme';
-
-  @override
-  String get paywallTrialCaptionMonthly =>
-      '7 gün ücretsizden sonra aylık ücretlendirme';
 
   @override
   String get paywallAutoRenewNotice =>

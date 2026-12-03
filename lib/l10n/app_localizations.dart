@@ -2009,12 +2009,6 @@ abstract class AppLocalizations {
   /// **'AI Sentence feedback'**
   String get outOfEnergyPremiumBenefitFeedback;
 
-  /// No description provided for @outOfEnergyTry7DaysFree.
-  ///
-  /// In en, this message translates to:
-  /// **'Try 7 days free'**
-  String get outOfEnergyTry7DaysFree;
-
   /// No description provided for @outOfEnergyExplorePremium.
   ///
   /// In en, this message translates to:
@@ -2356,18 +2350,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Start Now'**
   String get paywallCta;
-
-  /// No description provided for @paywallTrialCaptionAnnual.
-  ///
-  /// In en, this message translates to:
-  /// **'Billed annually after 7 days free'**
-  String get paywallTrialCaptionAnnual;
-
-  /// No description provided for @paywallTrialCaptionMonthly.
-  ///
-  /// In en, this message translates to:
-  /// **'Billed monthly after 7 days free'**
-  String get paywallTrialCaptionMonthly;
 
   /// No description provided for @paywallAutoRenewNotice.
   ///
